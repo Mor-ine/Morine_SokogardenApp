@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6BFFF"
+    tools:context=".SignInActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sign In"
+            android:textColor="#fff"
+            android:textSize="30sp"
+            android:textStyle="bold|italic"
+            android:textAlignment="center"
+            android:padding="20dp"
+            android:layout_margin="10dp"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:id="@+id/email"
+            android:hint="Enter Email"
+            android:textColorHint="@color/black"
+            android:textColor="@color/black"
+            android:background="@color/white"
+            android:padding="15dp"
+            android:layout_margin="10dp"
+            android:inputType="textEmailAddress"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:id="@+id/password"
+            android:hint="Enter Password"
+            android:textColorHint="@color/black"
+            android:textColor="@color/black"
+            android:background="@color/white"
+            android:padding="15dp"
+            android:layout_margin="10dp"
+            android:inputType="textPassword"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:backgroundTint="@color/black"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:padding="15dp"
+            android:id="@+id/login_btn"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Don't have an Account? Sign Up "
+            android:textAlignment="center"
+            android:textStyle="italic"
+            android:textColor="#B23F51B5"
+            android:textSize="24sp"
+            android:layout_margin="20dp"
+            android:id="@+id/signup_txt"/>
+
+
+    </LinearLayout>
+
+</ScrollView>
